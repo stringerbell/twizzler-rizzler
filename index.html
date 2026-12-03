@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Twizzler Rizzler</title>
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect x='11' y='2' width='10' height='28' rx='5' fill='%23e8172f' stroke='%231c0a10' stroke-width='2'/></svg>">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Lilita+One&family=Nunito:wght@600;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header id="topbar">
+    <div class="brand" aria-label="Twizzler Rizzler">
+      <a href="#/home" class="brand-part">Tw</a><button id="secret-i" class="brand-i" tabindex="-1" aria-hidden="true">i</button><a href="#/home" class="brand-part">zzler <span>Rizzler</span></a>
+    </div>
+    <nav>
+      <a class="navlink" href="#/home">🎮 Games</a>
+      <a class="navlink" href="#/shop">🛍️ Rizzler Shop</a>
+      <button id="mute" class="iconbtn" title="Sound on/off">🔊</button>
+      <div class="coinpill" title="Rizzler Coins"><span class="coin"></span><span id="coins">0</span></div>
+    </nav>
+  </header>
+  <main id="app"></main>
+  <script type="module" src="js/main.js"></script>
+</body>
+</html>
